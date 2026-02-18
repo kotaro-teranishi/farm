@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAM-MEE-TAM-GERD | Life as it is</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Prompt:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #32CD32; /* 明るいライムグリーン */
+            --dark-green: #1a5c1a;
+            --soft-white: #f9fbf9;
+            --text-black: #222;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Noto Sans JP', 'Prompt', sans-serif;
+            background-color: var(--soft-white);
+            color: var(--text-black);
+            overflow-x: hidden;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-sizing: border-box;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary-green);
+            text-decoration: none;
+        }
+
+        /* --- Hero Section --- */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #eef9ee 0%, #ffffff 100%);
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .thai-title {
+            font-size: 5rem;
+            color: var(--primary-green);
+            margin: 0;
+            line-height: 1.2;
+            opacity: 0.9;
+        }
+
+        .sub-title {
+            font-size: 1.5rem;
+            letter-spacing: 0.2rem;
+            margin-top: 10px;
+            color: var(--dark-green);
+        }
+
+        /* --- Section Styling --- */
+        section {
+            padding: 100px 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            border-left: 8px solid var(--primary-green);
+            padding-left: 20px;
+            margin-bottom: 50px;
+        }
+
+        /* --- Content Cards --- */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border: 1px solid #eee;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+		.card-image {
+			height: 250px;
+			background-size: cover;
+			background-position: center;
+			background-color: #ddd;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+		.card-image svg {
+			max-height: 80%;
+			max-width: 80%;
+		}
+        /* プレースホルダー色（本来はここに写真が入ります） */
+        .img-tour { background-color: #bdf2bd; }
+        .img-workshop { background-color: #98fb98; }
+        .img-farm { background-color: #bdf2bd; }
+
+        .card-content {
+            padding: 30px;
+        }
+
+        .card-content h3 {
+            font-size: 1.8rem;
+            margin-top: 0;
+            color: var(--dark-green);
+        }
+
+        .card-content p {
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: var(--primary-green);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: var(--dark-green);
+        }
+
+        footer {
+            background: var(--dark-green);
+            color: white;
+            padding: 50px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .thai-title { font-size: 3rem; }
+            section { padding: 50px 20px; }
+        }
+		
+
+	</style>
+
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">ตามมีตามเกิด</a>
+        <div>Menu</div>
+    </nav>
+
+    <header>
+        <h1 class="thai-title">ตามมีตามเกิด</h1>
+        <div class="sub-title">TAM-MEE-TAM-GERD</div>
+        <p>Simple life, real happiness.</p>
+    </header>
+
+    <section id="services">
+        <h2 class="section-title">Experience</h2>
+        <div class="services-grid">
+            
+            <div class="card">
+                <div class="card-image img-tour">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 25 200 160" height="250">
+					  <defs>
+						<style>
+						  .bike {
+							fill: none;
+							stroke: #f4c430; /* 黄色 */
+							stroke-width: 7;
+							stroke-linecap: round;
+							stroke-linejoin: round;
+						  }
+						  .leaf {
+							fill: #6bd66b;
+						  }
+						</style>
+					  </defs>
+
+					  <!-- Wheels -->
+					  <circle cx="60" cy="140" r="32" class="bike"/>
+					  <circle cx="160" cy="140" r="32" class="bike"/>
+
+					  <!-- Frame -->
+					  <path d="M60 140 L105 95 L130 140" class="bike"/>
+					  <path d="M105 95 L150 95 L160 140" class="bike"/>
+
+					  <!-- Seat -->
+					  <path d="M100 88 L115 88" class="bike"/>
+
+					  <!-- Handle -->
+					  <path d="M150 95 L170 85" class="bike"/>
+					  <path d="M170 85 L178 95" class="bike"/>
+
+					  <!-- Pedal -->
+					  <circle cx="105" cy="120" r="7" class="bike"/>
+
+					  <!-- Nature accent -->
+					  <path d="M105 60 C120 45, 140 55, 135 75 C120 85, 110 75, 105 60 Z" class="leaf"/>
+					</svg>
+				</div>
+                <div class="card-content">
+                    <h3>Tour</h3>
+                    <p>Welcome to ตามมีตามเกิด Tour,
+where every journey flows naturally.
+We offer authentic local experiences, peaceful nature,
+and unforgettable moments beyond typical tourism.</p>
+                    <a href="#" class="btn">Explore More</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image img-workshop">
+					<svg viewBox="0 0 500 250" xmlns="http://www.w3.org/2000/svg" height="250">
+					  <rect width="500" height="250" fill="transparent"/>
+
+					  <!-- pot -->
+					  <g transform="translate(250,145)">
+						<!-- body -->
+						<rect x="-80" y="-20" width="160" height="60" rx="18" fill="#4a6fa5"/>
+
+						<!-- rim -->
+						<rect x="-90" y="-30" width="180" height="18" rx="9" fill="#6f8fc4"/>
+
+						<!-- handles -->
+						<rect x="-105" y="-10" width="20" height="28" rx="8" fill="#4a6fa5"/>
+						<rect x="85" y="-10" width="20" height="28" rx="8" fill="#4a6fa5"/>
+					  </g>
+
+					  <!-- leaf (healthy / fresh cooking) -->
+					  <g transform="translate(250,85)">
+						<!-- main leaf -->
+						<path d="M0 0 
+								 C40 -50 90 -50 70 0
+								 C60 35 20 45 0 20
+								 C-20 45 -60 35 -70 0
+								 C-90 -50 -40 -50 0 0 Z"
+							  fill="#7fc8a9"/>
+
+						<!-- center vein -->
+						<path d="M0 5 L0 -20" stroke="#4f9f7d" stroke-width="3" stroke-linecap="round"/>
+					  </g>
+
+					  <!-- steam (experience / warmth) -->
+					  <g fill="#ffd166" transform="translate(250,70)">
+						<circle cx="-18" cy="0" r="4"/>
+						<circle cx="0" cy="-8" r="5"/>
+						<circle cx="18" cy="0" r="4"/>
+					  </g>
+					</svg>
+				
+				</div>
+                <div class="card-content">
+                    <h3>Workshop</h3>
+                    <p>Welcome to ตามมีตามเกิด Workshop,
+where you can learn, create, and connect with local culture.
+Experience traditional crafts, organic farming, and mindful living in a natural setting.</p>
+                    <a href="#" class="btn">Join Us</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image img-farm">
+					<svg viewBox="0 0 500 250" xmlns="http://www.w3.org/2000/svg" height="250">
+					  <rect width="500" height="250" fill="transparent"/>
+
+					  <!-- sun -->
+					  <g transform="translate(380,55)">
+						<circle r="20" fill="#ffd166"/>
+					  </g>
+
+					  <!-- field -->
+					  <g transform="translate(250,170)">
+						<rect x="-150" y="-20" width="300" height="60" rx="20" fill="#c49a6c"/>
+
+						<path d="M-130 0 Q-65 20 0 0 T130 0"
+							  stroke="#8d6e4f" stroke-width="4" fill="none" stroke-linecap="round"/>
+						<path d="M-130 18 Q-65 38 0 18 T130 18"
+							  stroke="#8d6e4f" stroke-width="4" fill="none" stroke-linecap="round"/>
+					  </g>
+
+					  <!-- plant -->
+					  <g transform="translate(120,110)">
+						<rect x="-3" y="0" width="6" height="40" rx="3" fill="#4f9f7d"/>
+
+						<path d="M0 10 
+								 C-35 -10 -60 10 -45 28
+								 C-28 40 -5 32 0 20 Z"
+							  fill="#7fc8a9"/>
+
+						<path d="M0 10 
+								 C35 -10 60 10 45 28
+								 C28 40 5 32 0 20 Z"
+							  fill="#7fc8a9"/>
+					  </g>
+
+					  <!-- cow -->
+					  <g transform="translate(300,115)" stroke="#444" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+						<!-- body -->
+						<rect x="-60" y="-25" width="90" height="50" rx="15" fill="#fff"/>
+
+						<!-- head -->
+						<rect x="30" y="-15" width="35" height="30" rx="10" fill="#fff"/>
+
+						<!-- ears -->
+						<path d="M30 -5 L20 -15"/>
+						<path d="M65 -5 L75 -15"/>
+
+						<!-- legs -->
+						<line x1="-40" y1="25" x2="-40" y2="45"/>
+						<line x1="-10" y1="25" x2="-10" y2="45"/>
+						<line x1="15" y1="25" x2="15" y2="45"/>
+						<line x1="40" y1="25" x2="40" y2="45"/>
+
+						<!-- tail -->
+						<path d="M-60 -10 Q-80 0 -70 20"/>
+
+						<!-- face -->
+						<circle cx="45" cy="-2" r="2" fill="#444"/>
+						<circle cx="55" cy="-2" r="2" fill="#444"/>
+						<path d="M45 8 Q50 12 55 8"/>
+
+						<!-- spots -->
+						<ellipse cx="-20" cy="-5" rx="10" ry="6" fill="#444" stroke="none"/>
+						<ellipse cx="5" cy="10" rx="8" ry="5" fill="#444" stroke="none"/>
+					  </g>
+					</svg>
+				
+				</div>
+                <div class="card-content">
+                    <h3>Farm</h3>
+                    <p>Welcome to ตามมีตามเกิด Farm,
+a place where life flows naturally.
+Here, you can relax, breathe fresh air, enjoy organic food,
+and rediscover the simple beauty of nature.</p>
+                    <a href="#" class="btn">Visit Farm</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 TAM-MEE-TAM-GERD. Stay Green, Stay Natural.</p>
+    </footer>
+
+</body>
+</html>
